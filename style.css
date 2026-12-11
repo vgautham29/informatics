@@ -1,0 +1,28 @@
+body {
+  background-color: lightblue;
+  font-family: "Times New Roman", sans-serif;
+}
+
+.my-work {
+  padding: 20px;
+}
+
+.work-card {
+  background-color: white;
+  padding: 20px;
+  margin: 20px;
+  border-radius: 10px;
+}
+
+.work-card iframe {
+  display: block;
+  max-width: 100%;
+  border: 0;
+}
+
+.project-images img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
